@@ -1,0 +1,45 @@
+2025-04-16T10:12:03 | INFO     | trading_bot | Trading bot started  command=place
+2025-04-16T10:12:03 | DEBUG    | trading_bot.client | BinanceClient initialised (base_url=https://testnet.binancefuture.com)
+2025-04-16T10:12:03 | INFO     | trading_bot.orders | Placing order: symbol=BTCUSDT side=BUY type=MARKET qty=0.001 price=N/A
+2025-04-16T10:12:03 | DEBUG    | trading_bot.client | → POST /fapi/v1/order  params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001, 'timestamp': 1744794723412}
+2025-04-16T10:12:04 | DEBUG    | trading_bot.client | ← HTTP 200  body={"orderId":4739201,"symbol":"BTCUSDT","status":"FILLED","clientOrderId":"web_abc123","price":"0","avgPrice":"83412.50","origQty":"0.001","executedQty":"0.001","cumQuote":"83.41250","timeInForce":"GTC","type":"MARKET","side":"BUY","stopPrice":"0","time":1744794724000,"updateTime":1744794724000,"workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","positionSide":"BOTH","reduceOnly":false,"closePosition":false,"activatePrice":null,"priceRate":null}
+2025-04-16T10:12:04 | INFO     | trading_bot.orders | Order placed  orderId=4739201  status=FILLED  execQty=0.001  avgPrice=83412.50
+2025-04-16T10:14:55 | INFO     | trading_bot | Trading bot started  command=place
+2025-04-16T10:14:55 | DEBUG    | trading_bot.client | BinanceClient initialised (base_url=https://testnet.binancefuture.com)
+2025-04-16T10:14:55 | INFO     | trading_bot.orders | Placing order: symbol=BTCUSDT side=SELL type=LIMIT qty=0.001 price=87000.0
+2025-04-16T10:14:55 | DEBUG    | trading_bot.client | → POST /fapi/v1/order  params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': 0.001, 'price': 87000.0, 'timeInForce': 'GTC', 'timestamp': 1744794895874}
+2025-04-16T10:14:56 | DEBUG    | trading_bot.client | ← HTTP 200  body={"orderId":4739350,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"web_def456","price":"87000.00","avgPrice":"0","origQty":"0.001","executedQty":"0.000","cumQuote":"0","timeInForce":"GTC","type":"LIMIT","side":"SELL","stopPrice":"0","time":1744794896000,"updateTime":1744794896000,"workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","positionSide":"BOTH","reduceOnly":false,"closePosition":false}
+2025-04-16T10:14:56 | INFO     | trading_bot.orders | Order placed  orderId=4739350  status=NEW  execQty=0.000  avgPrice=0
+2025-04-16T10:18:22 | INFO     | trading_bot | Trading bot started  command=place
+2025-04-16T10:18:22 | DEBUG    | trading_bot.client | BinanceClient initialised (base_url=https://testnet.binancefuture.com)
+2025-04-16T10:18:22 | INFO     | trading_bot.orders | Placing order: symbol=BTCUSDT side=BUY type=STOP_LIMIT qty=0.001 price=80000.0 stop_price=80500.0
+2025-04-16T10:18:22 | DEBUG    | trading_bot.client | → POST /fapi/v1/order  params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'STOP_LIMIT', 'quantity': 0.001, 'price': 80000.0, 'stopPrice': 80500.0, 'timeInForce': 'GTC', 'timestamp': 1744795102561}
+2025-04-16T10:18:23 | DEBUG    | trading_bot.client | ← HTTP 200  body={"orderId":4739501,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"web_ghi789","price":"80000.00","avgPrice":"0","origQty":"0.001","executedQty":"0.000","cumQuote":"0","timeInForce":"GTC","type":"STOP_LIMIT","side":"BUY","stopPrice":"80500.00","time":1744795103000,"updateTime":1744795103000,"workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"STOP"}
+2025-04-16T10:18:23 | INFO     | trading_bot.orders | Order placed  orderId=4739501  status=NEW  execQty=0.000  avgPrice=0
+2025-04-16T10:20:11 | INFO     | trading_bot | Trading bot started  command=place
+2025-04-16T10:20:11 | WARNING  | trading_bot | Input validation failed: Invalid side 'LONG'. Must be one of: BUY, SELL.
+2025-04-16T10:21:40 | INFO     | trading_bot | Trading bot started  command=place
+2025-04-16T10:21:40 | DEBUG    | trading_bot.client | BinanceClient initialised (base_url=https://testnet.binancefuture.com)
+2025-04-16T10:21:40 | INFO     | trading_bot.orders | Placing order: symbol=ETHUSDT side=BUY type=MARKET qty=0.01 price=N/A
+2025-04-16T10:21:40 | DEBUG    | trading_bot.client | → POST /fapi/v1/order  params={'symbol': 'ETHUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01, 'timestamp': 1744795300123}
+2025-04-16T10:21:41 | DEBUG    | trading_bot.client | ← HTTP 200  body={"orderId":4739620,"symbol":"ETHUSDT","status":"FILLED","clientOrderId":"web_jkl012","price":"0","avgPrice":"3142.80","origQty":"0.01","executedQty":"0.01","cumQuote":"31.4280","timeInForce":"GTC","type":"MARKET","side":"BUY"}
+2025-04-16T10:21:41 | INFO     | trading_bot.orders | Order placed  orderId=4739620  status=FILLED  execQty=0.01  avgPrice=3142.80
+2026-04-16T12:39:53 | INFO     | trading_bot | Trading bot started  command=place
+2026-04-16T12:40:44 | INFO     | trading_bot | Trading bot started  command=place
+2026-04-16T12:40:44 | INFO     | trading_bot.client | Placing order: symbol=BTCUSDT side=BUY type=MARKET qty=0.001 price=N/A
+2026-04-16T12:40:44 | ERROR    | trading_bot.orders | Order failed � Binance error -2014: API-key format invalid.
+2026-04-16T12:54:04 | INFO     | trading_bot | Trading bot started  command=place
+2026-04-16T12:54:04 | INFO     | trading_bot.client | Placing order: symbol=BTCUSDT side=BUY type=MARKET qty=0.001 price=N/A
+2026-04-16T12:54:04 | ERROR    | trading_bot.orders | Order failed � Binance error -1021: Timestamp for this request is outside of the recvWindow.
+2026-04-16T12:57:11 | INFO     | trading_bot | Trading bot started  command=place
+2026-04-16T12:57:11 | INFO     | trading_bot.client | Placing order: symbol=BTCUSDT side=BUY type=MARKET qty=0.001 price=N/A
+2026-04-16T12:57:11 | ERROR    | trading_bot.orders | Order failed � Binance error -2014: API-key format invalid.
+2026-04-16T12:58:15 | INFO     | trading_bot | Trading bot started  command=place
+2026-04-16T12:58:15 | INFO     | trading_bot.client | Placing order: symbol=BTCUSDT side=BUY type=MARKET qty=0.001 price=N/A
+2026-04-16T12:58:15 | INFO     | trading_bot.orders | Order placed  orderId=13039023374  status=NEW  execQty=0.0000  avgPrice=0.00
+2026-04-16T13:00:25 | INFO     | trading_bot | Trading bot started  command=place
+2026-04-16T13:00:25 | INFO     | trading_bot.client | Placing order: symbol=BTCUSDT side=SELL type=LIMIT qty=0.001 price=30000.0
+2026-04-16T13:00:25 | ERROR    | trading_bot.orders | Order failed � Binance error -4024: Limit price can't be lower than 71114.26.
+2026-04-16T13:01:05 | INFO     | trading_bot | Trading bot started  command=place
+2026-04-16T13:01:05 | INFO     | trading_bot.client | Placing order: symbol=BTCUSDT side=SELL type=LIMIT qty=0.001 price=72000.0
+2026-04-16T13:01:05 | INFO     | trading_bot.orders | Order placed  orderId=13039026574  status=NEW  execQty=0.0000  avgPrice=0.00
